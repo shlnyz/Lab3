@@ -10,11 +10,9 @@ Write a program to compute it with the first 20 terms! Note that the factorial c
 
 Hint: if you have used nested loops, try to simplify your solution! A single loop is enough to solve the problem.*/
 
-#include<stdio.h>
+#include <stdio.h>
 
 int main()
 {
-
-
-
+    return 0;
 }
