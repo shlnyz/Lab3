@@ -11,8 +11,18 @@ Write a program to compute it with the first 20 terms! Note that the factorial c
 Hint: if you have used nested loops, try to simplify your solution! A single loop is enough to solve the problem.*/
 
 #include <stdio.h>
-
 int main()
 {
+    double e = 1;
+    double fact = 1;
+    for (int i = 1; i <= 20; i++)
+    {
+        fact = fact * i;
+        e = e + (1 / fact);
+    }
+    printf("%lf", e);
     return 0;
 }
+
+// After the 14th digit, the calculation is not precise. In other words, this algorithm is correct until this value:
+// 2.71828182845904. After number 4, the value is incorrect.
